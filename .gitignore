@@ -1,0 +1,8 @@
+/target
+/data/raw
+/dist-data
+/web/node_modules
+/web/dist
+/web/src/pkg
+/sdk/pkg
+.DS_Store
