@@ -1,0 +1,9 @@
+[package]
+name = "etl"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+graph-format = { path = "../graph-format" }
+raptor-wasm = { path = "../raptor-wasm" }
+osmpbf = "0.3"
